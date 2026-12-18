@@ -66,8 +66,8 @@ const families = [
     parents: "Mrs. Shybee Thomas & Mr. Thomas John",
     home: "Vallookandathil House, Elanji, Ernakulam",
     grandparents: [
-      "VP John & Late Lillykutty · Vallookandathil",
-      "Late PU Joseph & Euphrasia · Palathinkal",
+      "Late Lillykutty & VP John · Vallookandathil",
+      "Euphrasia & Late PU Joseph · Palathinkal",
     ],
   },
 ];
@@ -151,28 +151,39 @@ export default function JohnAndElizebathInvitation({ eventType = "combined" }: {
           <div className="paper-topline"><span>With the blessings of our families</span><span>{isWedding ? "Thrissur · Kerala" : "Elanji · Kerala"}</span></div>
           <BotanicalMark className="paper-botanical" />
           <div className="invitation-letter reveal">
-            <p className="eyebrow ink-eyebrow">The wedding invitation</p>
-            <h2 id="invitation-heading">A day held close,<br /><em>shared with you</em></h2>
-            <p className="family-intro"><strong>Mrs. Jofy Kurian &amp; Mr. E J Kurian</strong><br />Hill Gardens, Kuttanellur, Thrissur</p>
-            <p className="request-line">cordially request your blessings and presence<br />at the wedding of their son</p>
-            <h3 className="invited-name">John</h3>
-            <p className="family-caption">Grandson of</p>
-            <p className="family-pair">Late Rosy Jos &amp; Late E P Jos<br /><span>Eluvathingal Muttikkal</span></p>
-            <span className="fine-and">and</span>
-            <p className="family-pair">Mrs. Thankamma Joseph &amp; Late T L Joseph<br /><span>Chirayath Thekkoodan</span></p>
-            <span className="with-word">with</span>
-            <h3 className="invited-name bride-name">Elizebath</h3>
-            <p className="family-caption">Daughter of</p>
-            <p className="family-pair">Mrs. Shybee Thomas &amp; Mr. Thomas John<br /><span>Vallookandathil, Elanji, Ernakulam</span></p>
-            <div className="invitation-details">
-              <span>{wedding.date}</span>
-              <strong>{wedding.time}</strong>
-              <span>St. John Bosco Church</span>
-              <span>Mariapuram, Kuttanellur, Thrissur</span>
-            </div>
-            <p className="reception-line">Followed by a reception from <strong>{wedding.receptionTime}</strong><br />at Lourdes Centenary Hall, East Fort, Thrissur</p>
-            <div className="sharing-joy"><span>Sharing the joy</span><p>Jos <i>·</i> Eliza <i>·</i> Anna <i>·</i> Simon <i>·</i> Ruth <i>·</i> Ian</p></div>
-          </div>
+  <p className="eyebrow ink-eyebrow">The wedding invitation</p>
+  <h2 id="invitation-heading">A day held close,<br /><em>shared with you</em></h2>
+
+  <p className="family-intro"><strong>Mrs. Jofy Kurian &amp; Mr. E J Kurian</strong><br />Hill Gardens, Kuttanellur, Thrissur</p>
+
+  <p className="request-line">cordially request your blessings and presence<br />at the wedding of their daughter</p>
+
+  <h3 className="invited-name bride-name">Elizebath</h3>
+  <p className="family-caption">Daughter of</p>
+  <p className="family-pair">Mrs. Shybee Thomas &amp; Mr. Thomas John<br /><span>Vallookandathil, Elanji, Ernakulam</span></p>
+
+  <span className="with-word">with</span>
+
+  <h3 className="invited-name">John</h3>
+  <p className="family-caption">Grandson of</p>
+  <p className="family-pair">Late Rosy Jos &amp; Late E P Jos<br /><span>Eluvathingal Muttikkal</span></p>
+  <span className="fine-and">and</span>
+  <p className="family-pair">Mrs. Thankamma Joseph &amp; Late T L Joseph<br /><span>Chirayath Thekkoodan</span></p>
+
+  <div className="invitation-details">
+    <span>{wedding.date}</span>
+    <strong>{wedding.time}</strong>
+    <span>St. John Bosco Church</span>
+    <span>Mariapuram, Kuttanellur, Thrissur</span>
+  </div>
+
+  <p className="reception-line">Followed by a reception from <strong>{wedding.receptionTime}</strong><br />at Lourdes Centenary Hall, East Fort, Thrissur</p>
+
+  <div className="sharing-joy">
+    <span>Sharing the joy</span>
+    <p>Jos <i>·</i> Eliza <i>·</i> Anna <i>·</i> Simon <i>·</i> Ruth <i>·</i> Ian</p>
+  </div>
+</div>
           <div className="paper-bottomline"><span>John &amp; Elizebath</span><span>09 · 01 · 2027</span></div>
         </div>
       </section>}
@@ -180,8 +191,6 @@ export default function JohnAndElizebathInvitation({ eventType = "combined" }: {
       <section className="about-section" id="about" aria-labelledby="about-heading">
         <div className="about-copy reveal">
           <BotanicalMark className="about-botanical" />
-          <p className="eyebrow ink-eyebrow">A little about us</p>
-          <h2 id="about-heading">Two families.<br /><em>One day.</em></h2>
           <span className="small-rule" />
           <p>With the blessings of the Almighty and the love of our families, we invite you to join us as we celebrate the beautiful union of Elizebath and John.</p>
           <p>Your presence and blessings will make our special day even more meaningful.</p>
@@ -253,9 +262,8 @@ export default function JohnAndElizebathInvitation({ eventType = "combined" }: {
             <p className="request-line">cordially request your presence and blessings<br />at the betrothal ceremony of their daughter</p>
             <h2 id="betrothal-heading" className="invited-name bride-name">Elizebath</h2>
             <p className="family-caption">Granddaughter of</p>
-            <p className="family-pair">VP John &amp; Late Lillykutty Vallookandathil</p>
-            <span className="fine-and">and</span>
-            <p className="family-pair">Late PU Joseph &amp; Euphrasia Palathinkal</p>
+            <p className="family-pair">Late Lillykutty &amp; VP John Vallookandathil,</p>
+            <p className="family-pair">Euphrasia &amp; Late PU Joseph Palathinkal</p>
             <span className="with-word">with</span>
             <h3 className="invited-name">John</h3>
             <p className="family-caption">Son of</p>

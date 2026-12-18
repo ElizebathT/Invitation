@@ -144,7 +144,7 @@ button { -webkit-tap-highlight-color: transparent; }
 .betrothal-frame { width: min(100%, 790px); padding: 0 22px; background: rgba(243,239,230,.58); }
 .betrothal-edition { position: relative; z-index: 1; display: block; padding: 26px 8px 15px; color: #7f7869; font-size: 8px; letter-spacing: 1.5px; text-align: center; text-transform: uppercase; }
 .betrothal-botanical { position: absolute; top: 28%; left: 3%; width: 85px; color: #a59a7a; opacity: .5; transform: rotate(-20deg) scaleX(-1); }
-.betrothal-letter { position: relative; z-index: 1; max-width: 530px; margin: 9px auto 35px; text-align: center; }
+.betrothal-letter { position: relative; z-index: 1; max-width: 530px; margin: 9px auto 35px; padding-top: 20px; text-align: center; }
 .betrothal-letter .eyebrow { margin-bottom: 20px; }
 .betrothal-letter .request-line { margin-top: 24px; }
 .betrothal-letter h2 { margin: 0; }
